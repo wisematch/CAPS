@@ -1,2 +1,2 @@
 # CAPS
-This code is for AAAI21 -- Diverse Knowledge Distillation for End-to-End Person Search
+This code is for CAPS: A Contextual Aligned End-to-end Anchor-free Framework for Efficient Person Search
